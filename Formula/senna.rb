@@ -1,28 +1,27 @@
 class Senna < Formula
   desc "Encode images as 24-bit colour ANSI art and show them as a shell-startup banner"
   homepage "https://github.com/jeffujioka/senna"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/jeffujioka/senna/releases/download/v0.1.0/senna-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "820d07555d69bbac3b90d0f021c20f2439df9749e1061cf9ae23425de9a27459"
+      url "https://github.com/jeffujioka/senna/releases/download/v0.1.1/senna-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "471850bfd76d3b4af447cc4b2e0edd8468cdfae54c3ea1eb43d0168b97a099c1"
     end
     on_intel do
-      url "https://github.com/jeffujioka/senna/releases/download/v0.1.0/senna-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3b229f180f87bc8019aa06ecd37ed6b14b0dc6f729ef70a3823c1d2644f4f087"
+      url "https://github.com/jeffujioka/senna/releases/download/v0.1.1/senna-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "3e07872979acdf6d2bb765a76e13986b420446264c3c93a07b778a3d18dac876"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jeffujioka/senna/releases/download/v0.1.0/senna-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e1459aebdb87495d03dc0148011739abc6df52497561870127b3d928f1f03443"
+      url "https://github.com/jeffujioka/senna/releases/download/v0.1.1/senna-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3579c5f000950702679a1f1f4794ad72838aca7d813f8edf04fe2861a8ea344b"
     end
     on_intel do
-      url "https://github.com/jeffujioka/senna/releases/download/v0.1.0/senna-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7f4690d8d7dbbce3546873fef3c4c7e774fae55cdc311d3f08d4a7e00e5cdece"
+      url "https://github.com/jeffujioka/senna/releases/download/v0.1.1/senna-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8a9ebd8806ed19b6796f97b7f117407b72aacd0613d5abaa30d58e522fb1947d"
     end
   end
 
